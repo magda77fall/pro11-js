@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Персонажи киновселенной Marvel: информация, фильмы и статус.">
+    <title>Герои Marvel</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="page-shell">
+        <p class="eyebrow">Путеводитель по киновселенной</p>
+        <h1>Герои Marvel</h1>
+        <p class="intro">Знакомьтесь с персонажами и смотрите, в каких фильмах они появлялись.</p>
+      </div>
+    </header>
+
+    <main class="page-shell">
+      <section class="toolbar" aria-label="Фильтр персонажей">
+        <div class="filter-control">
+          <label for="movie-filter">Фильм</label>
+          <select id="movie-filter" disabled>
+            <option value="all">Все фильмы</option>
+          </select>
+        </div>
+        <p id="results-count" class="results-count" aria-live="polite"></p>
+      </section>
+
+      <section id="characters" class="character-grid" aria-label="Карточки героев" aria-live="polite">
+        <p class="message">Загружаем героев…</p>
+      </section>
+    </main>
+
+    <footer class="page-shell site-footer">Информация о персонажах и фильмах из локальной базы проекта.</footer>
+  </body>
+</html>
